@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-13T04:35:17.542Z",
+  "external_network_requests_during_inference": 0,
+  "telemetry": {
+    "coldStartMs": 11737,
+    "asrLatenciesMs": [],
+    "ttsFirstAudioMs": [
+      17517,
+      17506,
+      17630,
+      16013,
+      19120,
+      5002,
+      5146
+    ],
+    "ttsTotalMs": [
+      17518,
+      17506,
+      17630,
+      16013,
+      19121,
+      15533,
+      15874
+    ],
+    "estimatedPeakMemoryMb": 205,
+    "externalNetworkBytes": 0
+  }
+}

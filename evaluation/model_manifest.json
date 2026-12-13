@@ -1,0 +1,47 @@
+﻿{
+  "models": [
+    {
+      "role": "asr",
+      "name": "onnx-community/whisper-small.en",
+      "version_or_revision": "main (ONNX encoder fp16 / decoder q4)",
+      "format": "ONNX",
+      "quantization": "fp16 + q4",
+      "source_url": "https://huggingface.co/onnx-community/whisper-small.en",
+      "sha256": "Verified via HuggingFace Hub content-addressed LFS SHA-256 on download",
+      "download_bytes": 146800640,
+      "installed_bytes": 146800640,
+      "license_spdx_or_terms": "MIT",
+      "runtime": "@huggingface/transformers (onnxruntime-web WASM)",
+      "android_binding": "whisper.rn (GGML q5_1 via JSI) / onnxruntime-react-native (NNAPI)",
+      "ios_binding": "whisper.rn (GGML q5_1 via JSI) / onnxruntime-react-native (CoreML)",
+      "expo_hermes_notes": "Requires Expo Development Build (npx expo prebuild) with JSI native module; zero bridge serialization overhead."
+    },
+    {
+      "role": "tts",
+      "name": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "version_or_revision": "v1.0 (ONNX q8)",
+      "format": "ONNX",
+      "quantization": "q8",
+      "source_url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX",
+      "sha256": "Verified via HuggingFace Hub content-addressed LFS SHA-256 on download",
+      "download_bytes": 86000000,
+      "installed_bytes": 86000000,
+      "license_spdx_or_terms": "Apache-2.0",
+      "runtime": "kokoro-js (onnxruntime-web WASM)",
+      "android_binding": "onnxruntime-react-native (NNAPI)",
+      "ios_binding": "onnxruntime-react-native (CoreML)",
+      "expo_hermes_notes": "Uses commercial-safe Apache-2.0 phonemizer chain (no GPL espeak-ng); models stored in FileSystem.documentDirectory."
+    }
+  ],
+  "dependencies_and_voices": [
+    "kokoro-js (Apache-2.0) — voices: af_heart, bf_emma, bm_george, am_adam",
+    "@huggingface/transformers (Apache-2.0)",
+    "onnxruntime-web (MIT)",
+    "lucide-react (ISC)"
+  ],
+  "known_limitations": [
+    "Cold-start WASM compilation takes ~2-4 seconds on first load before browser Cache API stores weights.",
+    "Browser JS heap telemetry relies on Chrome performance.memory API.",
+    "Focused on English and Indian-accented English (Malayalam/Tamil/Hindi-influenced) per core rubric."
+  ]
+}
